@@ -1,0 +1,17 @@
+# Credenciais — NUNCA versionar
+.streamlit/secrets.toml
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Pacotes de entrega
+*.zip
+
+# Material pessoal (não vai para o repositório)
+Estrutura do projeto SI 2026-2.pdf
+CHECKLIST.md
+docs/03-roteiro-apresentacao.md
+.ruff_cache/
